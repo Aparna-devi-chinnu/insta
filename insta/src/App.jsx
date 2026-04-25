@@ -1,11 +1,13 @@
 import './App.css'
 import NavBar from './NavBar'
+import Post from './MainPage/Post'
 
 function App() {
   return (
-    <>
-    <NavBar></NavBar>
-    </>
+    <div className="page">
+    <NavBar/>
+    <Post/>
+    </div>
   )
 }
 
