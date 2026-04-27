@@ -64,3 +64,18 @@
   max-width: 470px;      /* same as post width */
   margin: 0 auto;        /* 🔥 centers perfectly */
 }
+
+.iconHover{
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 10%;
+}
+
+.iconHover:hover{
+  background-color: #f2f2f2;
+}
+
+.optionsStyle{
+  margin-left: auto;
+  margin-right: 25px;
+}
