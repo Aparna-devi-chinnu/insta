@@ -28,6 +28,7 @@
   align-items: center;        /* vertical alignment */
   gap: 10px;                  /* space between image & name */
   padding: 10px 0;
+  position: relative;   /* 🔥 needed for absolute positioning */
 }
 
 .profilePic{
@@ -78,4 +79,27 @@
 .optionsStyle{
   margin-left: auto;
   margin-right: 25px;
+}
+
+.optionsMenu{
+  position: absolute;
+  top: 40px;           /* below the icon */
+  right: 0;
+  background: white;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  width: 150px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  z-index: 10;
+}
+
+.optionsMenu p{
+  margin: 0;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.optionsMenu p:hover{
+  background-color: #f2f2f2;
 }
