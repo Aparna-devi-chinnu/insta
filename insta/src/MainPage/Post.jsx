@@ -1,13 +1,11 @@
 import PostHeader from "./PostHeader";
 import PostBody from "./PostBody";
-import profilePic from '../assets/profilePic.jpg' 
-import postPic from '../assets/postPic.avif' 
 
-function Post(){
+function Post({name , profilePic ,postPic}){
 
     return(
         <div className="post" >
-            <PostHeader name="dummyName" profilePic={profilePic}/>
+            <PostHeader name={name} profilePic={profilePic}/>
             <PostBody postPic={postPic}/>
         </div>
 

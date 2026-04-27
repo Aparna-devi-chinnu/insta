@@ -6,14 +6,15 @@
 .navBar{
    font-family: "Lucida Handwriting", cursive;
    border-right: 1px solid #ccc;
-   margin: 20px;
-   margin-top: 0px;
+   height: 100vh;
+   width: 250px;
+   position: fixed;     /* 🔥 key */
+   top: 0;
+   left: 0;
    padding: 20px;
-   height: 100vh;   
-   text-align: left;
-   width: 150px;
+   box-sizing: border-box;
+   background-color: white;  /* prevents overlap issues */
 }
-
 .post{
   width: 470px;
   margin: 20px auto;
@@ -52,4 +53,14 @@
   width: 100%;
   height: 500px;
   object-fit: cover;   /* 🔥 crops instead of stretching */
+}
+
+.mainContent{
+  margin-left: 250px;
+  padding: 20px;
+}
+
+.feed{
+  max-width: 470px;      /* same as post width */
+  margin: 0 auto;        /* 🔥 centers perfectly */
 }
