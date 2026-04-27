@@ -132,3 +132,15 @@
   width: 100%;
   font-size: 14px;
 }
+
+.imageGrid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);  /* 3 columns */
+  gap: 5px;
+}
+
+.gridImage{
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
