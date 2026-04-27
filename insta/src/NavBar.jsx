@@ -6,7 +6,8 @@ function NavBar({setActivePage}){
          onClick={() => setActivePage("home")}> 
             Home
         </h3>
-         <h3 class="bi bi-search-heart iconHover"> Search</h3>
+         <h3 class="bi bi-search-heart iconHover"
+         onClick={() => setActivePage("search")}> Search</h3>
         </div>
     );
 }

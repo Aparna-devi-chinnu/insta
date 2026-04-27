@@ -103,3 +103,32 @@
 .optionsMenu p:hover{
   background-color: #f2f2f2;
 }
+
+.searchPage{
+  margin-left: 250px;
+  padding: 20px;
+}
+
+.searchHeader{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #efefef;
+  padding: 10px;
+  border-radius: 8px;
+  width: 1000px;
+  margin-bottom: 20px;
+}
+
+.searchIcon{
+  font-size: 18px;
+  color: gray;
+}
+
+.searchInput{
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+}
