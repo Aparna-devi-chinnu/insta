@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Options from './Options'
 
 function PostHeader({name,profilePic}){
 
@@ -10,14 +11,7 @@ function PostHeader({name,profilePic}){
            <p className="userName" >{name}</p>
            <i className="bi bi-three-dots iconHover optionsStyle"
            onClick={() => setShowOptions(!showOptions)} ></i>
-        {showOptions && (
-        <div className="optionsMenu">
-          <p>Report</p>
-          <p>Unfollow</p>
-          <p>Go to post</p>
-          <p>Cancel</p>
-        </div>
-      )}
+        {showOptions && (<Options/>)}
         </div>
 
     );
